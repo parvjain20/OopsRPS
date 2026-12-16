@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>PARV // THE GRAVITY CHAMBER — 3D Spatial RPS</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Skeleton Handoff Boot -->
+  <div class="skeleton-boot" id="skeleton-boot">
+    <div class="skel-ring"></div>
+    <div class="skel-bar"></div>
+  </div>
+
+  <!-- 3D Spatial Chamber & Pond Ripple -->
+  <div id="chamber"></div>
+  <canvas id="pond-canvas"></canvas>
+
+  <!-- Floating 3D-Tracked Artifact Labels -->
+  <div class="artifact-label" id="lbl-rock">ROCK</div>
+  <div class="artifact-label" id="lbl-scissors">SCISSOR</div>
+  <div class="artifact-label" id="lbl-paper">PAPER</div>
+  <div class="center-prompt" id="center-prompt">DROP HERE<br>TO CLASH</div>
+
+  <!-- Liquid Glass Scoreboard -->
+  <header class="top-hud">
+    <nav class="scoreboard liquid-glass">
+      <div class="score-pill" id="parv-pill"><h1 id="parv">Parv - 0</h1></div>
+      <span class="vs-dot">VS</span>
+      <div class="score-pill" id="comp-pill"><h1 id="comp">Computer - 0</h1></div>
+    </nav>
+  </header>
+
+  <!-- Top-Right Tools: Hold Reset + Toggle Squash -->
+  <div class="right-tools">
+    <button class="hold-reset" id="hold-reset">
+      <div class="hold-fill" id="hold-fill"></div>
+      <span id="hold-label">Hold Reset</span>
+    </button>
+    <button class="toggle-squash" id="theme-toggle" aria-label="Toggle Void / Glacial Mode">
+      <div class="toggle-knob"></div>
+    </button>
+  </div>
+
+  <!-- Bottom Result Banner -->
+  <footer class="bottom-hud">
+    <div class="status-pill liquid-glass">
+      <h1 id="nuetral">Grab &amp; drag a 3D artifact into the Singularity</h1>
+    </div>
+    <div class="hint-sub">Drag &amp; Drop · Fling · or Tap any orbiting 3D object</div>
+  </footer>
+
+  <!-- Original Button IDs preserved for keyboard/screen-reader compatibility -->
+  <div class="sr-controls">
+    <button id="btn1">Rock</button>
+    <button id="btn2">Scissor</button>
+    <button id="btn3">Paper</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
